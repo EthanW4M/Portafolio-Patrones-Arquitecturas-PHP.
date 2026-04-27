@@ -1,0 +1,21 @@
+{
+    "name": "estudiante/portafolio",
+    "description": "Portafolio de patrones de diseño",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Kelvin Manaure, 2629-D6"
+        }
+    ],
+    "minimum-stability": "stable",
+    "autoload": {
+        "classmap": [
+            "Arquitecturas/",
+            "Patrones/"
+        ]
+    },
+    "require-dev": {
+        "phpstan/phpstan": "^2.1"
+    }
+}
